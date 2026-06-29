@@ -1,0 +1,729 @@
+/* ========================================================
+   CSS Variables: Your Custom Colors Master Class Configuration
+   ======================================================== */
+:root {
+    --bg-general: #FAF6F2;      /* Warm Off-White */
+    --bg-cards: #FFFFFF;        /* White for Cards */
+    --primary-color: #B3263A;   /* Cherry Red Primary */
+    --banner-color: #8F1D2C;    /* Deep Red for Banner */
+    --secondary-color: #E89AA9; /* Rose Pink Secondary */
+    --extra-color: #F6D6DE;     /* Light Pink highlights */
+    --text-main: #3A2326;       /* Dark Reddish Brown for text */
+    --text-muted: #8C7B7F;      /* Warm Gray for subtext */
+    --border-color: #F0E2E5;    /* Very Light Pink Borders */
+    --hover-color: #6D1622;     /* Deep Burgundy for Hovers */
+    
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --shadow-soft: 0 10px 35px rgba(58, 35, 38, 0.04);
+    --shadow-hover: 0 20px 45px rgba(143, 29, 44, 0.09);
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* Document Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-general);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+    text-align: left; /* Left alignment for total English feel */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Typography Headings layout */
+.section-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.sub-title {
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.large-menu-title {
+    font-family: var(--font-heading);
+    font-size: 38px;
+    color: var(--text-main);
+    font-weight: 800;
+}
+
+.title-divider {
+    width: 70px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 15px auto 0;
+    border-radius: 20px;
+}
+
+/* ========================================================
+   [1] Main Navigation Header Style
+   ======================================================== */
+.main-header {
+    background-color: rgba(250, 246, 242, 0.96);
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.logo i {
+    color: var(--primary-color);
+    margin-right: 6px;
+}
+
+.nav-menu a {
+    color: var(--text-main);
+    text-decoration: none;
+    margin: 0 16px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.nav-menu a:hover {
+    color: var(--primary-color);
+}
+
+.header-cta {
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: var(--transition);
+}
+
+.header-cta:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+/* ========================================================
+   [2] Hero Welcome Canvas Banner
+   ======================================================== */
+.hero-banner {
+    background-image: url('https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    padding: 180px 0;
+    text-align: center;
+    position: relative;
+    background-color: var(--banner-color);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(143, 29, 44, 0.88), rgba(58, 35, 38, 0.93));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-subtitle {
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: 56px;
+    margin: 18px 0 25px;
+    line-height: 1.2;
+}
+
+.hero-desc {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 40px;
+}
+
+.hero-btns .btn-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 14px 34px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-right: 15px;
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.hero-btns .btn-primary:hover {
+    background-color: var(--hover-color);
+}
+
+.hero-btns .btn-secondary {
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 12px 34px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.hero-btns .btn-secondary:hover {
+    background-color: #fff;
+    color: var(--banner-color);
+}
+
+/* ========================================================
+   [3] Modern Responsive Menu Grid & Cards Systems
+   ======================================================== */
+.menu-section-block {
+    padding: 85px 0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.menu-card {
+    background-color: var(--bg-cards);
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+}
+
+.menu-card:hover {
+    transform: translateY(-12px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* Card Image Setup */
+.card-image {
+    width: 100%;
+    height: 250px;
+    background-color: var(--extra-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.menu-card:hover .card-image img {
+    transform: scale(1.06);
+}
+
+/* Dynamic Badges styling */
+.card-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+    z-index: 5;
+    letter-spacing: 0.5px;
+}
+
+.banner-badge { background-color: var(--primary-color); }
+.extra-badge { background-color: var(--banner-color); }
+
+/* Card Information text area */
+.card-info {
+    padding: 25px;
+    text-align: left;
+}
+
+.title-en-main {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    color: var(--text-main);
+    margin-bottom: 6px;
+    font-weight: 800;
+}
+
+.product-desc {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+    min-height: 44px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border-color);
+    padding-top: 15px;
+    margin-top: 10px;
+}
+
+.price {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.calories {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.calories i {
+    color: var(--secondary-color);
+    margin-right: 4px;
+}
+
+/* ========================================================
+   [4] Seasonal Premium Banner Offers Box
+   ======================================================== */
+.offers-section {
+    background-color: var(--banner-color);
+    padding: 80px 0;
+    color: #fff;
+    text-align: center;
+}
+
+.offers-box {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.offer-tag {
+    background-color: var(--secondary-color);
+    color: var(--hover-color);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 15px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.offers-box h2 {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    margin: 18px 0;
+}
+
+.offers-box p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.price-strike {
+    font-size: 16px;
+    text-decoration: line-through;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 30px;
+}
+
+.new-offer-price {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-size: 24px;
+    font-weight: 800;
+    display: inline-block;
+    margin-left: 6px;
+}
+
+/* ========================================================
+   [5] Story Content Layout (About Us Section)
+   ======================================================== */
+.about-section {
+    padding: 100px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-text {
+    color: var(--text-muted);
+    margin: 20px 0 35px;
+    font-size: 15px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.feat-box {
+    background-color: var(--bg-cards);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.feat-icon {
+    color: var(--primary-color);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.feat-box h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.feat-box p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.about-graphics {
+    width: 100%;
+    height: 420px;
+}
+
+.graphic-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--extra-color), var(--border-color));
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.graphic-placeholder i {
+    font-size: 52px;
+    margin-bottom: 12px;
+}
+
+.graphic-placeholder p {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.graphic-placeholder span {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+/* ========================================================
+   [6] Social Proof Testimonials (Reviews Section)
+   ======================================================== */
+.reviews-section {
+    padding: 95px 0;
+    background-color: var(--bg-cards);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.reviews-rating-summary {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.big-rating {
+    font-size: 56px;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+.stars i {
+    color: #FFC107;
+    font-size: 18px;
+}
+
+.reviews-rating-summary p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-top: 6px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.review-card {
+    background-color: var(--bg-general);
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.avatar-placeholder {
+    width: 46px;
+    height: 46px;
+    background-color: var(--extra-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary-color);
+}
+
+.reviewer-info h4 {
+    font-size: 16px;
+}
+
+.review-date {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.review-stars {
+    margin-bottom: 12px;
+}
+
+.review-stars i {
+    color: #FFC107;
+    font-size: 13px;
+}
+
+.review-comment {
+    font-size: 14px;
+    color: var(--text-main);
+    font-style: italic;
+}
+
+/* ========================================================
+   [7] Real Google Maps Integration & Contacts
+   ======================================================== */
+.contact-section {
+    padding: 100px 0 0 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+}
+
+.contact-info-panel {
+    padding-bottom: 100px;
+    text-align: left;
+}
+
+.contact-details-list {
+    margin: 35px 0;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contact-item i {
+    color: var(--primary-color);
+    background-color: var(--extra-color);
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.contact-item h4 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.contact-action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.contact-action-buttons a {
+    text-decoration: none;
+    padding: 13px 26px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: var(--transition);
+}
+
+.map-btn {
+    background-color: var(--text-main);
+    color: #fff;
+}
+
+.map-btn:hover {
+    background-color: #000;
+}
+
+.whatsapp-btn {
+    background-color: #25D366;
+    color: #fff;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebd58;
+    transform: translateY(-2px);
+}
+
+.social-links-title {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    background-color: var(--bg-cards);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-main);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-icon:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+.map-container {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+}
+
+/* ========================================================
+   [8] Main Elegant Footer Area
+   ======================================================== */
+.main-footer {
+    background-color: var(--text-main);
+    color: var(--extra-color);
+    padding: 35px 0;
+    text-align: center;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+/* ========================================================
+   Responsive Media Framework Breakpoints
+   ======================================================== */
+@media (max-width: 992px) {
+    .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-graphics, .map-container {
+        height: 360px;
+    }
+    .contact-info-panel {
+        padding-bottom: 30px;
+    }
+    .hero-title {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu, .header-cta {
+        display: none;
+    }
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-action-buttons {
+        flex-direction: column;
+    }
+}
